@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>В России запустили новую программу поддержки малого бизнеса — СМИ</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600&family=PT+Serif:ital,wght@0,400;0,700;1,400&family=PT+Sans:wght@400;700&display=swap" rel="stylesheet">
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  :root { --black: #1a1a1a; --gray: #6b6b6b; --light: #f5f4f0; --accent: #c8102e; --border: #e0ddd6; --white: #ffffff; }
+  html { font-size: 16px; scroll-behavior: smooth; }
+  body { font-family: 'PT Serif', Georgia, serif; background: var(--white); color: var(--black); line-height: 1.7; }
+  .site-header { border-bottom: 1px solid var(--border); padding: 0 40px; background: var(--white); position: sticky; top: 0; z-index: 100; }
+  .header-inner { max-width: 1100px; margin: 0 auto; display: flex; align-items: center; justify-content: space-between; height: 64px; }
+  .logo { font-family: 'Playfair Display', serif; font-size: 22px; font-weight: 600; color: var(--black); text-decoration: none; }
+  .logo span { color: var(--accent); }
+  nav { display: flex; gap: 28px; }
+  nav a { font-family: 'PT Sans', sans-serif; font-size: 13px; text-transform: uppercase; letter-spacing: 0.8px; color: var(--gray); text-decoration: none; transition: color 0.2s; }
+  nav a:hover { color: var(--black); }
+  nav a.active { color: var(--black); font-weight: 700; }
+  .breadcrumb { max-width: 740px; margin: 32px auto 0; padding: 0 20px; font-family: 'PT Sans', sans-serif; font-size: 12px; color: var(--gray); display: flex; gap: 8px; align-items: center; }
+  .breadcrumb a { color: var(--gray); text-decoration: none; }
+  .breadcrumb a:hover { color: var(--accent); }
+  .breadcrumb span { color: var(--border); }
+  article { max-width: 740px; margin: 0 auto; padding: 24px 20px 80px; }
+  .article-tag { display: inline-block; font-family: 'PT Sans', sans-serif; font-size: 11px; font-weight: 700; letter-spacing: 1.2px; text-transform: uppercase; color: var(--accent); background: rgba(200,16,46,0.06); padding: 4px 10px; border-radius: 2px; margin-bottom: 16px; }
+  h1 { font-family: 'Playfair Display', serif; font-size: clamp(26px, 4vw, 38px); font-weight: 600; line-height: 1.25; letter-spacing: -0.5px; color: var(--black); margin-bottom: 20px; }
+  .article-meta { display: flex; align-items: center; gap: 16px; padding: 16px 0; border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); margin-bottom: 32px; font-family: 'PT Sans', sans-serif; font-size: 13px; color: var(--gray); }
+  .meta-date { display: flex; align-items: center; gap: 6px; }
+  .meta-dot { width: 3px; height: 3px; border-radius: 50%; background: var(--border); }
+  .meta-source a { color: var(--gray); text-decoration: none; }
+  .meta-source a:hover { color: var(--accent); }
+  .article-lead { font-size: 18px; font-style: italic; color: #333; line-height: 1.6; margin-bottom: 32px; padding-left: 20px; border-left: 3px solid var(--accent); }
+  .article-body p { font-size: 17px; line-height: 1.8; color: #2a2a2a; margin-bottom: 22px; }
+  .article-body h2 { font-family: 'Playfair Display', serif; font-size: 22px; font-weight: 600; margin: 36px 0 16px; color: var(--black); }
+  .pullquote { margin: 36px 0; padding: 24px 28px; background: var(--light); border-left: 4px solid var(--accent); font-size: 18px; font-style: italic; color: #333; line-height: 1.6; }
+  .tips-block { background: #f9f8f5; border: 1px solid var(--border); border-radius: 4px; padding: 24px 28px; margin: 32px 0; }
+  .tips-block h3 { font-family: 'PT Sans', sans-serif; font-size: 13px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.8px; color: var(--accent); margin-bottom: 16px; }
+  .tips-block ul { list-style: none; display: flex; flex-direction: column; gap: 10px; }
+  .tips-block li { font-family: 'PT Sans', sans-serif; font-size: 15px; color: #333; display: flex; gap: 10px; align-items: flex-start; }
+  .tips-block li::before { content: '—'; color: var(--accent); flex-shrink: 0; margin-top: 1px; }
+  .article-source { margin-top: 40px; padding-top: 20px; border-top: 1px solid var(--border); font-family: 'PT Sans', sans-serif; font-size: 13px; color: var(--gray); display: flex; align-items: center; gap: 8px; }
+  .article-source a { color: var(--accent); text-decoration: none; font-weight: 700; }
+  .article-source a:hover { text-decoration: underline; }
+  .article-tags { margin-top: 28px; display: flex; flex-wrap: wrap; gap: 8px; }
+  .tag { font-family: 'PT Sans', sans-serif; font-size: 12px; color: var(--gray); border: 1px solid var(--border); padding: 4px 12px; border-radius: 20px; text-decoration: none; transition: all 0.2s; }
+  .tag:hover { border-color: var(--black); color: var(--black); }
+  footer { background: var(--black); color: #888; padding: 40px; text-align: center; font-family: 'PT Sans', sans-serif; font-size: 13px; }
+  footer .footer-logo { font-family: 'Playfair Display', serif; font-size: 20px; color: var(--white); margin-bottom: 12px; }
+  footer .footer-logo span { color: var(--accent); }
+  @media (max-width: 600px) { .site-header { padding: 0 16px; } nav { display: none; } article { padding: 20px 16px 60px; } .article-lead { padding-left: 14px; font-size: 16px; } .article-body p { font-size: 16px; } }
+</style>
+</head>
+<body>
+<header class="site-header">
+  <div class="header-inner">
+    <a href="#" class="logo">Горо<span>д</span>Медиа</a>
+    <nav>
+      <a href="#">Новости</a>
+      <a href="#">Общество</a>
+      <a href="#">Экономика</a>
+      <a href="#" class="active">СМИ</a>
+      <a href="#">О нас</a>
+    </nav>
+  </div>
+</header>
+<div class="breadcrumb">
+  <a href="#">Главная</a><span>/</span>
+  <a href="#">СМИ</a><span>/</span>
+  Экономика
+</div>
+<article>
+  <div class="article-tag">Экономика</div>
+  <h1>В России запустили новую программу поддержки малого и среднего бизнеса</h1>
+  <div class="article-meta">
+    <div class="meta-date">
+      <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+      5 марта 2025
+    </div>
+    <div class="meta-dot"></div>
+    <div class="meta-source">Источник: <a href="https://rbc.ru" target="_blank" rel="noopener">РБК</a></div>
+  </div>
+  <p class="article-lead">Министерство экономического развития анонсировало расширенный пакет льгот и субсидий для предпринимателей. Программа охватит более 500 тысяч компаний по всей стране.</p>
+  <div class="article-body">
+    <p>Правительство России утвердило новый пакет мер поддержки малого и среднего предпринимательства на 2025–2027 годы. Общий объём финансирования составит порядка 150 миллиардов рублей. Основной акцент сделан на производственные предприятия, IT-компании и агробизнес.</p>
+    <h2>Что входит в программу</h2>
+    <p>Предприниматели смогут получить льготные кредиты по ставке от 4,5% годовых через уполномоченные банки. Также предусмотрены налоговые каникулы для вновь зарегистрированных ИП в приоритетных отраслях — производстве, сельском хозяйстве и социальных услугах.</p>
+    <div class="pullquote">«Мы хотим, чтобы предприниматель думал о развитии бизнеса, а не о том, где взять деньги на следующий месяц. Именно для этого создана эта программа»</div>
+    <p>Отдельный блок программы посвящён цифровизации: компании смогут получить субсидию на покупку отечественного программного обеспечения в размере до 700 тысяч рублей. Заявки принимаются через портал Госуслуг начиная с апреля 2025 года.</p>
+    <div class="tips-block">
+      <h3>Кто может подать заявку</h3>
+      <ul>
+        <li>ИП и юридические лица с выручкой до 2 млрд рублей в год</li>
+        <li>Компании, зарегистрированные в реестре МСП не менее 6 месяцев</li>
+        <li>Предприятия без задолженностей по налогам и страховым взносам</li>
+        <li>Организации, не находящиеся в процессе банкротства или ликвидации</li>
+      </ul>
+    </div>
+    <p>По словам представителей министерства, упрощённый порядок подачи заявок позволит сократить время рассмотрения до 10 рабочих дней. Ранее этот процесс занимал до двух месяцев.</p>
+  </div>
+  <div class="article-source">
+    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg>
+    Источник: <a href="https://www.rbc.ru" target="_blank" rel="noopener">РБК — Российский бизнес-канал</a>
+  </div>
+  <div class="article-tags">
+    <a href="#" class="tag">Малый бизнес</a>
+    <a href="#" class="tag">Субсидии</a>
+    <a href="#" class="tag">Экономика</a>
+    <a href="#" class="tag">Господдержка</a>
+  </div>
+</article>
+<footer>
+  <div class="footer-logo">Горо<span>д</span>Медиа</div>
+  <p>© 2025 Все права защищены</p>
+</footer>
+</body>
+</html>
